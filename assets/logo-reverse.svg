@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="cbi-mark">
+  <title id="cbi-mark">Cycle Breaker Initiative: a tree with visible roots enclosed by two circular arrows</title>
+  <defs>
+    <linearGradient id="cbi-arc" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#5FB57A"/>
+    </linearGradient>
+  </defs>
+  <!-- cycle arrows -->
+  <g fill="none" stroke="url(#cbi-arc)" stroke-width="8">
+    <path d="M17.5 71.4A44 44 0 0 1 98.1 38"/>
+    <path d="M102.5 48.6A44 44 0 0 1 21.9 82"/>
+  </g>
+  <g fill="url(#cbi-arc)">
+    <path d="M102.6 45.8L90.6 40.1L103.6 32.6Z"/>
+    <path d="M17.4 74.2L29.4 79.9L16.4 87.4Z"/>
+  </g>
+  <!-- canopy -->
+  <g fill="#5FB57A">
+    <circle cx="60" cy="43" r="13"/>
+    <circle cx="46" cy="51" r="10"/>
+    <circle cx="74" cy="51" r="10"/>
+    <circle cx="52" cy="36" r="8"/>
+    <circle cx="68" cy="36" r="8"/>
+  </g>
+  <!-- trunk and roots -->
+  <path d="M57 56h6v20h-6z" fill="#C9A87C"/>
+  <g fill="none" stroke="#C9A87C" stroke-width="3" stroke-linecap="round">
+    <path d="M60 76c-7 4-11 7-17 7"/>
+    <path d="M60 76c7 4 11 7 17 7"/>
+    <path d="M60 76v9"/>
+  </g>
+</svg>
