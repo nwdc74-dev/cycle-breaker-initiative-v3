@@ -1,33 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="cbi-mark">
-  <title id="cbi-mark">Cycle Breaker Initiative: a tree with visible roots enclosed by two circular arrows</title>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="cbi-mark-rev">
+  <title id="cbi-mark-rev">Cycle Breaker Initiative: a tree with visible roots enclosed by three circular arrows</title>
   <defs>
-    <linearGradient id="cbi-arc" x1="0" y1="0" x2="1" y2="1">
+    <!-- Reversed variant, for navy surfaces. Same geometry as logo.svg; the
+         palette is lifted so every element clears contrast against the navy
+         token #0E2A47: white 14.57:1, light teal and light green both above
+         5:1, tan trunk 6.52:1. The artwork's own navy blue and dark brown are
+         unusable here; they measure below 1.6:1 and disappear.
+         Note for editors: a double hyphen is illegal inside an XML comment
+         and silently breaks the whole file, so avoid writing CSS token names
+         with their leading dashes in here. -->
+    <linearGradient id="cbiArcARev" x1="10" y1="76" x2="71" y2="9" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#8ED2DC"/>
+    </linearGradient>
+    <linearGradient id="cbiArcBRev" x1="84" y1="14" x2="93" y2="100" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#8ED2DC"/>
       <stop offset="1" stop-color="#5FB57A"/>
     </linearGradient>
+    <path id="cbiLeafRev" d="M0-1C.78-.5.78.5 0 1-.78.5-.78-.5 0-1Z"/>
   </defs>
-  <!-- cycle arrows -->
-  <g fill="none" stroke="url(#cbi-arc)" stroke-width="8">
-    <path d="M17.5 71.4A44 44 0 0 1 98.1 38"/>
-    <path d="M102.5 48.6A44 44 0 0 1 21.9 82"/>
+
+  <!-- ── cycle arrows ── -->
+  <g fill="none" stroke-width="6">
+    <path d="M10.5 76.1A52 52 0 0 1 70.8 9.1" stroke="url(#cbiArcARev)"/>
+    <path d="M84.4 14.1A52 52 0 0 1 93.4 99.8" stroke="url(#cbiArcBRev)"/>
+    <path d="M40.5 108.2A52 52 0 0 1 12.9 82" stroke="#FFFFFF"/>
   </g>
-  <g fill="url(#cbi-arc)">
-    <path d="M102.6 45.8L90.6 40.1L103.6 32.6Z"/>
-    <path d="M17.4 74.2L29.4 79.9L16.4 87.4Z"/>
-  </g>
-  <!-- canopy -->
+  <path d="M80.6 11.3 67.3 15.5 70.4 1.8Z" fill="#8ED2DC"/>
+  <path d="M85.8 106.3 90.4 93.2 99.5 103.8Z" fill="#5FB57A"/>
+  <path d="M8.4 73.1 20 80.6 7.6 87Z" fill="#FFFFFF"/>
+
+  <!-- ── canopy ── -->
   <g fill="#5FB57A">
-    <circle cx="60" cy="43" r="13"/>
-    <circle cx="46" cy="51" r="10"/>
-    <circle cx="74" cy="51" r="10"/>
-    <circle cx="52" cy="36" r="8"/>
-    <circle cx="68" cy="36" r="8"/>
+    <use href="#cbiLeafRev" transform="translate(60 18) scale(5.5)"/>
+    <use href="#cbiLeafRev" transform="translate(50 21) rotate(-25) scale(5)"/>
+    <use href="#cbiLeafRev" transform="translate(70 21) rotate(25) scale(5)"/>
+    <use href="#cbiLeafRev" transform="translate(40 27) rotate(-35) scale(5.5)"/>
+    <use href="#cbiLeafRev" transform="translate(60 28) scale(6)"/>
+    <use href="#cbiLeafRev" transform="translate(80 27) rotate(35) scale(5.5)"/>
+    <use href="#cbiLeafRev" transform="translate(30 34) rotate(-45) scale(5.5)"/>
+    <use href="#cbiLeafRev" transform="translate(46 34) rotate(-20) scale(6.5)"/>
+    <use href="#cbiLeafRev" transform="translate(60 38) scale(5)"/>
+    <use href="#cbiLeafRev" transform="translate(74 34) rotate(20) scale(6.5)"/>
+    <use href="#cbiLeafRev" transform="translate(90 34) rotate(45) scale(5.5)"/>
+    <use href="#cbiLeafRev" transform="translate(25 42) rotate(-55) scale(5)"/>
+    <use href="#cbiLeafRev" transform="translate(36 43) rotate(-40) scale(6)"/>
+    <use href="#cbiLeafRev" transform="translate(48 45) rotate(-15) scale(6.5)"/>
+    <use href="#cbiLeafRev" transform="translate(72 45) rotate(15) scale(6.5)"/>
+    <use href="#cbiLeafRev" transform="translate(84 43) rotate(40) scale(6)"/>
+    <use href="#cbiLeafRev" transform="translate(95 42) rotate(55) scale(5)"/>
+    <use href="#cbiLeafRev" transform="translate(30 50) rotate(-60) scale(4.5)"/>
+    <use href="#cbiLeafRev" transform="translate(41 52) rotate(-45) scale(5)"/>
+    <use href="#cbiLeafRev" transform="translate(53 52) rotate(-20) scale(4.2)"/>
+    <use href="#cbiLeafRev" transform="translate(67 52) rotate(20) scale(4.2)"/>
+    <use href="#cbiLeafRev" transform="translate(79 52) rotate(45) scale(5)"/>
+    <use href="#cbiLeafRev" transform="translate(90 50) rotate(60) scale(4.5)"/>
   </g>
-  <!-- trunk and roots -->
-  <path d="M57 56h6v20h-6z" fill="#C9A87C"/>
-  <g fill="none" stroke="#C9A87C" stroke-width="3" stroke-linecap="round">
-    <path d="M60 76c-7 4-11 7-17 7"/>
-    <path d="M60 76c7 4 11 7 17 7"/>
-    <path d="M60 76v9"/>
+
+  <!-- ── trunk, forking into two limbs and flaring toward the base ── -->
+  <path fill="#C9A87C" d="M48.6 35.6C52.6 40 56.1 45.4 57.1 50.8L56.7 91H63.3L62.9 50.8C63.9 45.4 67.4 40 71.4 35.6 67 39 63 43.6 60 48.4 57 43.6 53 39 48.6 35.6Z"/>
+
+  <!-- ── roots ── -->
+  <g fill="none" stroke="#C9A87C" stroke-linecap="round">
+    <path d="M60 90v18" stroke-width="2.8"/>
+    <path d="M59.2 92C51 95.5 39 98 24 100.8" stroke-width="2.5"/>
+    <path d="M60.8 92C69 95.5 81 98 96 100.8" stroke-width="2.5"/>
+    <path d="M59.4 94C50.5 99 43 103 35.5 107.5" stroke-width="2"/>
+    <path d="M60.6 94C69.5 99 77 103 84.5 107.5" stroke-width="2"/>
+    <path d="M59.6 97C55.5 102 52 106 49 109.5" stroke-width="1.6"/>
+    <path d="M60.4 97C64.5 102 68 106 71 109.5" stroke-width="1.6"/>
+    <path d="M44 97.5C41 100.5 39.5 103.5 38 106.5" stroke-width="1.2"/>
+    <path d="M76 97.5C79 100.5 80.5 103.5 82 106.5" stroke-width="1.2"/>
+    <path d="M31 99.8C29 102 28 104 27 106.5" stroke-width="1.1"/>
+    <path d="M89 99.8C91 102 92 104 93 106.5" stroke-width="1.1"/>
   </g>
 </svg>
