@@ -5,17 +5,17 @@
 
   /* ─────────────────────────────────────────────────────────────
      THE ONE PLACE THE FORM ENDPOINT IS CONFIGURED.
-     Replace YOUR_FORM_ID with the real Formspree id. The same string also
-     appears in each form's action="" attribute so the forms still work with
-     JavaScript disabled — a project-wide find-and-replace of YOUR_FORM_ID
-     updates every copy at once, and check-integrity.mjs verifies they match.
+     The same id also appears in each form's action="" attribute so the forms
+     still work with JavaScript disabled, and check-integrity.mjs verifies the
+     two stay in sync. To point the site at a different Formspree form, change
+     it here and in every action="" attribute together.
      The "still a placeholder?" check just below is deliberately assembled
      from parts at runtime so that same find-and-replace cannot rewrite it.
      ───────────────────────────────────────────────────────────── */
-  var FORM_ENDPOINT = 'https://formspree.io/f/YOUR_FORM_ID';
+  var FORM_ENDPOINT = 'https://formspree.io/f/myegoyly';
 
-  // Assembled from parts at runtime so the project-wide find-and-replace of the
-  // placeholder described above cannot rewrite this sentinel too. If it could,
+  // Assembled from parts at runtime so a find-and-replace of the placeholder
+  // cannot rewrite this sentinel too. If it could,
   // the "not connected" branch below would fire forever once the endpoint was
   // set correctly, and no form would ever submit.
   var PLACEHOLDER_ID = ['YOUR', 'FORM', 'ID'].join('_');
