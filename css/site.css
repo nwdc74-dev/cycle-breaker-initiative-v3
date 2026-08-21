@@ -401,12 +401,10 @@ body:has(dialog[open]) { overflow: hidden; }
 /* ═══ 17. Founder ═══ */
 .founder { display: grid; gap: 2.5rem; }
 @media (min-width: 820px) { .founder { grid-template-columns: 0.8fr 1.2fr; gap: 4rem; align-items: start; } }
-.founder__photo {
-  aspect-ratio: 4 / 5; background: var(--slate);
-  border: 1px dashed var(--gold); display: grid; place-items: center;
-  font-size: var(--step-label); font-weight: 600; letter-spacing: 0.16em;
-  text-transform: uppercase; color: var(--gold-ink);
-}
+/* Now a real image rather than a placeholder box. The photograph is portrait 2:3;
+   it keeps its own aspect rather than being cropped to the old 4:5 frame, because
+   the composition is deliberate. */
+.founder__photo { width: 100%; height: auto; }
 .founder__bio { display: grid; gap: 1.25rem; }
 .founder__bio p { font-size: var(--step-lead); line-height: 1.62; max-width: 56ch; }
 
