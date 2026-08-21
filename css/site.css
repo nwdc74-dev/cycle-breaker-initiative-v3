@@ -419,6 +419,21 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 .founder__bio .founder__link { font-size: 0.9375rem; }
 
+/* Long-form Insights pieces. Paragraphs already carry --measure globally, so this
+   only supplies vertical rhythm, subhead scale, and the two meta lines. */
+.article { display: grid; gap: 1.15rem; }
+.article h2 {
+  font-size: var(--step-h3); line-height: 1.25; max-width: 32ch;
+  margin-top: 1.75rem;
+}
+.article__themes {
+  font-family: var(--ui); font-size: var(--step-label); font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-ink);
+  padding-bottom: 1rem; border-bottom: 1px solid var(--rule); margin-bottom: 0.75rem;
+}
+.article__meta { font-family: var(--ui); font-size: 0.9375rem; color: rgba(255, 255, 255, 0.82); }
+.article strong { color: var(--navy); font-weight: 600; }
+
 .creds { display: grid; gap: 2.25rem; margin-top: clamp(2.5rem, 5vw, 3.5rem); }
 @media (min-width: 760px) { .creds { grid-template-columns: 1fr 1fr; gap: 2.5rem 3.5rem; } }
 .cred h3 {
