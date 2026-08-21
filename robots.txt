@@ -1,5 +1,5 @@
 User-agent: *
 Allow: /
-Disallow: /assets/capability-statement-placeholder.pdf
+Disallow: /assets/cbi-capability-statement.pdf
 
 Sitemap: https://cyclebreakerinitiative.com/sitemap.xml
