@@ -410,6 +410,15 @@ body:has(dialog[open]) { overflow: hidden; }
 .founder__bio { display: grid; gap: 1.25rem; }
 .founder__bio p { font-size: var(--step-lead); line-height: 1.62; max-width: 56ch; }
 
+/* The framing note and profile link sit below the bio and must read quieter than
+   it - .founder__bio p would otherwise size them as lede text. Both colours are
+   already verified pairings on white. */
+.founder__bio .founder__frame {
+  font-size: 0.9375rem; line-height: 1.6; color: var(--ink-soft);
+  padding-top: 1.25rem; border-top: 1px solid var(--rule);
+}
+.founder__bio .founder__link { font-size: 0.9375rem; }
+
 .creds { display: grid; gap: 2.25rem; margin-top: clamp(2.5rem, 5vw, 3.5rem); }
 @media (min-width: 760px) { .creds { grid-template-columns: 1fr 1fr; gap: 2.5rem 3.5rem; } }
 .cred h3 {
