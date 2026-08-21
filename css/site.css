@@ -417,8 +417,28 @@ body:has(dialog[open]) { overflow: hidden; }
 }
 .founder__bio .founder__link { font-size: 0.9375rem; }
 
+/* Sibling links at the foot of each Insights piece, so an article is not a
+   dead end for a reader or a crawler. */
+.article__related {
+  display: grid; gap: 0.5rem; margin-top: 2.5rem;
+  padding-top: 1.25rem; border-top: 1px solid var(--rule);
+}
+.article__related span {
+  font-family: var(--ui); font-size: var(--step-label); font-weight: 600;
+  letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-soft);
+}
+.article__related a { font-size: 0.9375rem; }
+
 /* Long-form Insights pieces. Paragraphs already carry --measure globally, so this
    only supplies vertical rhythm, subhead scale, and the two meta lines. */
+/* Questions asked before the first conversation. Visible content is required -
+   FAQPage markup describing text a visitor cannot see is a structured-data violation. */
+.faq { display: grid; gap: 1.75rem; margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+.faq__item { border-top: 1px solid var(--rule); padding-top: 1.25rem; }
+.faq__item h3 { font-family: var(--ui); font-size: 1rem; font-weight: 600; letter-spacing: 0; }
+.faq__item p { margin-top: 0.5rem; font-size: 0.9375rem; max-width: 60ch; }
+@media (min-width: 760px) { .faq { grid-template-columns: 1fr 1fr; gap: 2rem 3rem; } }
+
 /* Sits between a form heading and its first field. */
 .form__intro { font-size: 0.9375rem; color: var(--ink-soft); margin-top: 0.5rem; max-width: 44ch; }
 
