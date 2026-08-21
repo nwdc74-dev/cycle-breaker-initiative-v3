@@ -419,6 +419,9 @@ body:has(dialog[open]) { overflow: hidden; }
 
 /* Long-form Insights pieces. Paragraphs already carry --measure globally, so this
    only supplies vertical rhythm, subhead scale, and the two meta lines. */
+/* Sits between a form heading and its first field. */
+.form__intro { font-size: 0.9375rem; color: var(--ink-soft); margin-top: 0.5rem; max-width: 44ch; }
+
 .article { display: grid; gap: 1.15rem; }
 .article h2 {
   font-size: var(--step-h3); line-height: 1.25; max-width: 32ch;
