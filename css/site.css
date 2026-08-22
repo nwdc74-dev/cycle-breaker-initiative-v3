@@ -391,7 +391,17 @@ body:has(dialog[open]) { overflow: hidden; }
 .way__rank { font-family: var(--display); font-size: 0.875rem; font-variant-numeric: tabular-nums; color: var(--gold-ink); }
 .way h3 { font-size: 1.1875rem; }
 .way p { max-width: 52ch; }
-@media (min-width: 760px) { .way { grid-template-columns: 4rem 1fr; } .way__rank { grid-row: 1 / -1; } }
+@media (min-width: 760px) {
+  /* The rank sits in column 1; the heading and paragraph BOTH belong in column 2.
+     Placing them explicitly matters: `grid-row: 1 / -1` on the rank resolves -1 to the
+     last line of the EXPLICIT grid, and no rows are declared here, so it spanned a
+     single row instead of two. The paragraph then auto-placed into column 1 row 2 and
+     rendered 64px wide - one word per line. (.spine__rail uses the same idiom safely,
+     because .spine has exactly two children and therefore only one row.) */
+  .way { grid-template-columns: 4rem 1fr; }
+  .way__rank { grid-column: 1; grid-row: 1; }
+  .way > :not(.way__rank) { grid-column: 2; }
+}
 .ways__note { margin-top: 2.5rem; padding-top: 1.5rem; border-top: 1px solid var(--gold); font-size: 0.9375rem; max-width: 56ch; }
 
 .case { margin-top: clamp(2rem, 4vw, 3rem); border-left: 2px solid var(--emerald); padding-left: clamp(1.25rem, 3vw, 2rem); display: grid; gap: 1.25rem; }
