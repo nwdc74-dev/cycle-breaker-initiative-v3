@@ -198,7 +198,13 @@ sup { font-size: 0.55em; opacity: 0.75; vertical-align: super; line-height: 0; l
   font-size: var(--step-label); font-weight: 600; letter-spacing: 0.16em;
   text-transform: uppercase; color: var(--gold-ink); margin-bottom: 0.35rem;
 }
-.tier p:not(.tier__label) { max-width: 38ch; }
+/* 38ch was right when .tier only ever appeared inside .brief, which is a half-width
+   card in a two-column grid. The homepage briefs no longer carry tiers, so every
+   remaining .tier sits in a full-width spine body about 944px across - and 38ch
+   (395px) left the text as a narrow ribbon with half the column empty. 52ch matches
+   .way p, which is the same situation on Our Approach. If tiers ever return to a
+   .brief, the grid column caps them well below this anyway. */
+.tier p:not(.tier__label) { max-width: 52ch; }
 
 /* ═══ 11. The four-stage flow, value pillars, trust statements ═══ */
 .flow {
