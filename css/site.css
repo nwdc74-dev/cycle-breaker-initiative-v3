@@ -254,20 +254,6 @@ sup { font-size: 0.55em; opacity: 0.75; vertical-align: super; line-height: 0; l
 }
 .system p:not(.system__mark) { font-size: 0.9375rem; max-width: 32ch; }
 
-/* Levels I-III with what each covers. Sits on the navy band, so it reuses the
-   gold-on-navy and white-on-navy pairings already verified by check-contrast. */
-.level-detail {
-  list-style: none; padding: 1.25rem 0 0; margin-top: 1.75rem;
-  border-top: 1px solid var(--gold);
-  display: grid; gap: 1.75rem;
-}
-.level-detail__mark {
-  font-family: var(--display); font-size: 0.9375rem; letter-spacing: 0.14em;
-  text-transform: uppercase; color: var(--gold); margin-bottom: 0.45rem;
-}
-.level-detail p:not(.level-detail__mark) { font-size: 0.9375rem; max-width: 46ch; }
-@media (min-width: 820px) { .level-detail { grid-template-columns: repeat(3, 1fr); gap: 2rem; } }
-
 .levels {
   list-style: none; padding: 1rem 0 0; margin-top: 1.5rem;
   border-top: 1px solid var(--gold);
