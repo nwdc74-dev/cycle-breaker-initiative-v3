@@ -1,0 +1,20 @@
+# Cloudflare Pages reads this file as configuration and never serves it.
+# One rule block, applied to every response.
+#
+# The CSP allows 'unsafe-inline' for scripts because every page carries two
+# inline <script> blocks - the JSON-LD and the one line that adds the `js`
+# class - and the brief forbids a build step, so there is nothing to generate
+# per-page hashes. It still pins which HOSTS may supply code, which is the
+# injection vector that actually matters for a static site. Styles need it too:
+# 28 inline style="--d:..." attributes drive the entrance animations.
+#
+# HSTS is deliberately NOT set here. Turn it on in the Cloudflare dashboard
+# under SSL/TLS > Edge Certificates, where it can be switched off again if
+# something goes wrong. A max-age sent from here is remembered by browsers and
+# cannot be taken back.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: accelerometer=(), camera=(), geolocation=(), gyroscope=(), magnetometer=(), microphone=(), payment=(), usb=()
+  Content-Security-Policy: default-src 'self'; base-uri 'self'; object-src 'none'; frame-ancestors 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self' https://formspree.io; form-action 'self' https://formspree.io; upgrade-insecure-requests
