@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /assets/cbi-capability-statement.pdf
 
-Sitemap: https://cyclebreakerinitiative.com/sitemap.xml
+Sitemap: https://cyclebreakerinitiativellc.com/sitemap.xml

@@ -85,13 +85,13 @@
   /* ─── Forms ─── */
   var MESSAGES = {
     unconfigured:
-      'This form is not connected yet. Please email partnerships@cyclebreakerinitiative.com and ' +
+      'This form is not connected yet. Please email partnerships@cyclebreakerinitiativellc.com and ' +
       'we will respond right away.',
     offline:
       'We could not reach the server. Check your connection, or email ' +
-      'partnerships@cyclebreakerinitiative.com.',
+      'partnerships@cyclebreakerinitiativellc.com.',
     server:
-      'Something went wrong on our end. Please email partnerships@cyclebreakerinitiative.com and ' +
+      'Something went wrong on our end. Please email partnerships@cyclebreakerinitiativellc.com and ' +
       'we will follow up.',
     sending: 'Sending…'
   };
