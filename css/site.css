@@ -141,7 +141,19 @@ sup { font-size: 0.55em; opacity: 0.75; vertical-align: super; line-height: 0; l
     radial-gradient(120% 90% at 15% 0%, #14375B 0%, transparent 60%),
     linear-gradient(160deg, var(--navy) 0%, var(--navy-deep) 100%);
   color: var(--white);
-  padding-block: clamp(4.5rem, 11vw, 9.5rem) clamp(4rem, 9vw, 8rem);
+  /* Vertical padding is capped against viewport HEIGHT as well as width.
+     Keyed to width alone - the original clamp(4.5rem, 11vw, 9.5rem) - it hit
+     the 9.5rem ceiling on any screen wider than ~1380px and stayed at 152px
+     however SHORT the window was. A maximized 1536x730 laptop therefore lost
+     166px, 23% of the screen, before the first word, and cut the lede off
+     mid-sentence. min() lets whichever axis is scarcer decide.
+
+     On phones the width term and the 4.5rem floor still win (11vw = 41px at
+     375px wide, floored to 72px), so mobile renders exactly as before. That
+     is also why plain vh is fine here rather than dvh: the vh term never gets
+     to choose on a small screen, so the mobile URL-bar ambiguity never
+     applies. Measured, not assumed - see the commit message. */
+  padding-block: clamp(4.5rem, min(11vw, 9vh), 9.5rem) clamp(4rem, min(9vw, 7.5vh), 8rem);
   border-bottom: 1px solid var(--gold);
 }
 /* Topographic contour texture. Kept in a pseudo-element so its opacity is
